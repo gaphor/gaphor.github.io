@@ -7,15 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2026-06-18 21:35-0400\n"
-"PO-Revision-Date: 2026-06-08 08:01+0000\n"
+"PO-Revision-Date: 2027-01-02 12:52+0000\n"
 "Last-Translator: vikdevelop <vikdevelop@proton.me>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/gaphor/gaphor-github-io/cs/>\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/gaphor/gaphor-"
+"github-io/cs/>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.6\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: _platforms/01-windows.md
@@ -162,7 +163,9 @@ msgstr "Arch Linux"
 #. type: Plain text
 #: _platforms/03-linux.md
 msgid "The Gaphor [Arch package](https://archlinux.org/packages/extra/any/gaphor/) can be installed with:"
-msgstr "Gaphor [balíček Arch] (https://archlinux.org/packages/extra/any/gaphor/) can be installed with:"
+msgstr ""
+"Gaphor [balíček Arch](https://archlinux.org/packages/extra/any/gaphor/) can "
+"be installed with:"
 
 #. type: Fenced code block (bash)
 #: _platforms/03-linux.md
@@ -174,12 +177,14 @@ msgstr "sudo pacman -S gaphor\n"
 #: _platforms/03-linux.md
 #, no-wrap
 msgid "Debian/Ubuntu based distributions"
-msgstr ""
+msgstr "Distribuce založené na Ubuntu a Debianu"
 
 #. type: Plain text
 #: _platforms/03-linux.md
 msgid "The Gaphor [Deb package](https://tracker.debian.org/pkg/gaphor) can be installed with:"
 msgstr ""
+"[Balíček Deb pro Gaphor](https://tracker.debian.org/pkg/gaphor) může být "
+"nainstalován pomocí:"
 
 #. type: Fenced code block (bash)
 #: _platforms/03-linux.md
@@ -554,7 +559,9 @@ msgstr "Na webu je několik více než 10 let starých článků o Gaphoru. Něk
 #. type: Bullet: '- '
 #: _pages/tutorials.md
 msgid "[Methods & Tools website reviewed Gaphor version 2.7.1 in December 2021 on a Window 10.](https://www.methodsandtools.com/tools/gaphor.php)"
-msgstr "[Webové stránky Metody a nástroje recenzovaly verzi Gaphor 2.7.1 v prosinci 2021 na Window 10.] (https://www.methodsandtools.com/tools/gaphor.php)"
+msgstr ""
+"[Webové stránky Metody a nástroje recenzovaly verzi Gaphor 2.7.1 v prosinci "
+"2021 na Window 10.](https://www.methodsandtools.com/tools/gaphor.php)"
 
 #. type: Bullet: '- '
 #: _pages/tutorials.md
